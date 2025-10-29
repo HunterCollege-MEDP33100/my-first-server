@@ -19,6 +19,7 @@ const server = http.createServer(function(request, response) {
                 response.end(data);
             }
         })
+    
     } else {
         // if url does not exist, return 404
         response.writeHead(404);
