@@ -4,15 +4,15 @@
   "description": "Create and host a simple Node.js server that returns a basic HTML page.",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/itznotisrael/my-first-server.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "ltiqon@gmail.com",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/itznotisrael/my-first-server/issues"
