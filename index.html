@@ -4,15 +4,196 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My First Server</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
     <style>
-        /* Your CSS goes here */
+        body {
+        display: flex;
+        background: #000000;
+        background: radial-gradient(circle, rgba(0, 0, 0, 1) 20%, rgba(82, 0, 153, 1) 100%);
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: 100vh;
+        }
+
+        h1 {
+        color: whitesmoke;
+        margin-bottom: 100px;
+        font-family: "Creepster", system-ui;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 75px;
+        animation: vertical-shaking 0.35s infinite;
+        }
+
+        @keyframes vertical-shaking {
+        0% { transform: translateY(0) }
+        25% { transform: translateY(5px) }
+        50% { transform: translateY(-5px) }
+        75% { transform: translateY(5px) }
+        100% { transform: translateY(0) }
+        }
+
+        .pumpkin {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        width: 300px;
+        height: auto;
+        }
+
+        .stalk {
+        border-bottom: 30px solid green;
+        border-left: 5px solid transparent;
+        border-right: 5px solid transparent;
+        height: 0;
+        width: 25px;
+        position: relative;
+        top: 2px;
+        }
+
+        .segment {
+        background-color: orange;
+        height: 200px;
+        width: 150px;
+        border-radius: 50%;
+        top: 0;
+        border: 1px solid darkorange;
+        }
+
+        .segments {
+        display: flex;
+        align-items: center;
+        }
+
+        .centre {
+        z-index: 2;
+        }
+
+        .left-1, .right-1 {
+        z-index: 1;
+        width: 120px;
+        height: 190px;
+        margin: 0 -80px;
+        }
+
+        .left-2, .right-2 {
+        z-index: 0;
+        width: 100px;
+        height: 180px;
+        }
+
+        .eyes {
+        position: relative;
+        bottom: 160px;
+        display: flex;
+        width: 140px;
+        justify-content: space-between;
+        z-index: 3;
+        }
+
+        .eye {
+        height: 0;
+        width: 0;
+        border-left: 20px solid transparent;
+        border-right: 20px solid transparent;
+        border-bottom: 40px solid black;
+        border-top: 0px solid transparent;
+        }
+
+        .mouth {
+        width: 170px;
+        height: 40px;
+        background-color: black;
+        position: relative;
+        bottom: 120px;
+        z-index: 3;
+        border-radius: 0 0 45px 45px;
+        }
+
+        .mouth:before {
+        content: '';
+        background-color: orange;
+        position: relative;
+        width: 20px;
+        height: 20px;
+        left: 40px;
+        z-index: 3;
+        display: block;
+        }
+
+        .pumpkin:hover .segment {
+        background-color: darkorange;
+        border: 1px solid orange;
+        }
+
+        .pumpkin:hover .eye {
+        border-bottom: 40px solid yellow;
+        }
+
+        .pumpkin:hover .stalk {
+        border-bottom: 30px solid darkgreen;
+        }
+
+        .pumpkin:hover .mouth {
+        background-color: yellow;
+        }
+
+        .pumpkin:hover .mouth:before {
+        background-color: darkorange;
+        }
+
+        .footer {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        background-color: black;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        }
+
+        a:link {
+        text-decoration: none;
+        font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a:visited {
+        text-decoration: none;
+        }
+
+        a:hover {
+        color: darkorange;
+        background-color: transparent;
+        text-decoration: none;
+        }
     </style>
 </head>
 <body>
-    <!-- Your HTML goes here -->
-    
-    <script>
-        // Your javascript code (optional)
-    </script>
+  <h1>Happy Halloween!</h1>
+  <div class="pumpkin">
+  <div class="stalk"></div>
+  <div class="segments">
+    <div class="segment left-2"></div>
+    <div class="segment left-1"></div>
+    <div class="segment centre"></div>
+    <div class="segment right-1"></div>
+    <div class="segment right-2"></div>
+  </div>
+
+  <div class="eyes">
+    <div class="eye left-eye"></div>
+    <div class="eye right-eye"></div>
+  </div>
+  
+  <div class="mouth"></div>
+  </div>
+  <div class="footer">
+  <a href="https://codepen.io/adamhale-exe/pen/GRzKpmq" target="_blank">pumpkin code reference</a>
+   
 </body>
 </html>
