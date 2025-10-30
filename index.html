@@ -1,18 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Server</title>
-    <style>
-        /* Your CSS goes here */
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My First Halloween Server</title>
+  <style>
+    /* Your CSS goes here */
+    :root { 
+      --bg:#0a0a0a; 
+      --card:#1a1a1a; 
+      --accent:#ff7518; 
+      --muted:#d1d5db; 
+      --spooky:#f97316;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:radial-gradient(#1a1a1a);
+      color:var(--muted);
+      font-family:'Creepster';
+      padding:24px;
+      background-size:cover;
+    }
+
+    .card{
+      width:min(800px,96%);
+      background:rgba(0,0,0,0.7);
+      border:2px solid var(--accent);
+      border-radius:16px;
+      padding:32px;
+      text-align:center;
+    }
+
+   
+    p.lead{color:#8d0202;margin:0 0 18px}
+
+    button{
+      background:var(--accent);
+      border:none;
+      color:black;
+      padding:10px 16px;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:bold;
+      transition:all 0.3s ease;
+    }
+    button:hover{
+      background:#ff5500;
+      color:white;
+      transform:scale(1.05);
+    }
+    button.alt{
+      background:transparent;
+      border:1px solid var(--accent);
+      color:var(--accent);
+    }
+    button.alt:hover{
+      background:var(--accent);
+      color:black;
+    }
+
+    .hidden{display:none}
+    footer{margin-top:20px;color:var(--muted);font-size:0.9rem}
+    ul{text-align:left;margin:20px auto;max-width:500px}
+
+    
+    
+    
+  </style>
 </head>
 <body>
-    <!-- Your HTML goes here -->
-    
-    <script>
-        // Your javascript code (optional)
-    </script>
+  <main class="card" role="main">
+    <header>
+      <h1>🎃 Welcome to the Haunted Server 🎃</h1>
+    </header>
+
+    <section>
+      <p class="lead" id="intro">Your browser has just been cursed. If you don't give us a treat, your laptop will PERMANENTLY freeze on 10/31 at 11:59 pm. MUAHAHA! 👻</p>
+      <button id="continueBtn">GIVE US A TREAT!🍬</button>
+      <div style="height:10px"></div>
+      <button id="tipsBtn" class="alt">Need survival tips?</button>
+    </section>
+
+    <section id="tips" class="hidden" style="margin-top:18px">
+      <h2>👼 An Angel's Survival Tip 👼</h2>
+      <ul>
+        <li><span class="emoji">👼</span> Refresh the page NOW!</li>
+        
+      </ul>
+    </section>
+
+    <footer>
+      <small>🎃</small>
+    </footer>
+  </main>
+
+  <script>
+    // JavaScript for Halloween interaction
+    const continueBtn = document.getElementById('continueBtn');
+    const tipsBtn = document.getElementById('tipsBtn');
+    const tips = document.getElementById('tips');
+    const intro = document.getElementById('intro');
+
+    continueBtn.addEventListener('click', () => {
+      tips.classList.remove('hidden');
+      intro.textContent = '😈 WE LIED TO YOU! We stole your candy and a ghost will freeze your laptop in 10 SECONDS! 😈';
+    });
+
+    tipsBtn.addEventListener('click', () => {
+      alert('Tip: never trust a cursed server 😈');
+    });
+  </script>
 </body>
 </html>
