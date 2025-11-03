@@ -1,18 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Server</title>
+    <title>🎃 Spooky Server</title>
     <style>
-        /* Your CSS goes here */
+        body {
+            background-color: #0b0b0b;
+            color: #ff7518;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 8px black;
+        }
+
+        .ghost {
+            font-size: 5em;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
     </style>
 </head>
+
 <body>
-    <!-- Your HTML goes here -->
-    
-    <script>
-        // Your javascript code (optional)
-    </script>
+    <h1>👻 Welcome to My Spooky Server! 👻</h1>
+    <div class="ghost">🕸️🎃🕷️</div>
+    <p>Happy Halloween from Node.js!</p>
 </body>
+
 </html>
