@@ -3,16 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Server</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Beastly&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Niconne&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sancreek&display=swap" rel="stylesheet">
+
+    <title>Random Font & Image</title>
+
     <style>
-        /* Your CSS goes here */
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #bef7ce;
+            margin: 0;
+        }
+
+        #thankyou {
+            font-size: 80px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .rubik-beastly-regular {
+            font-family: "Rubik Beastly", system-ui;
+            font-weight: 400;
+        }
+
+        .niconne-regular {
+            font-family: "Niconne", cursive;
+            font-weight: 400;
+        }
+
+        .bungee-shade-regular {
+            font-family: "Bungee Shade", sans-serif;
+            font-weight: 400;
+        }
+
+        .sancreek-regular {
+            font-family: "Sancreek", serif;
+            font-weight: 400;
+        }
+
+        #randomizer {
+            border-radius: 30px;
+            font-size: 1.2em;
+            cursor: pointer;
+            margin-bottom: 20px;
+            font-family: "Niconne", cursive;
+            background-color: #faeed2;
+        }
+
+        #randomizer:hover {
+            border-radius: 30px;
+            font-size: 1.5em;
+            cursor: pointer;
+            margin-bottom: 20px;
+            background-color: #f2cf7c;
+            font-family: "Niconne", cursive;
+        }
+
+        #cats img {
+            width: 300px;
+            height: auto;
+            border-radius: 10px;
+            transition: opacity 0.5s ease;
+        }
     </style>
 </head>
 <body>
-    <!-- Your HTML goes here -->
-    
+
+    <p id="thankyou">Thank you for visiting!</p>
+
+    <div id="cats">
+    </div>
+
+    <button id="randomizer">Click here!</button>
+
     <script>
-        // Your javascript code (optional)
+        const fonts = [
+            "rubik-beastly-regular",
+            "niconne-regular",
+            "bungee-shade-regular",
+            "sancreek-regular"
+        ];
+
+
+        const message = document.getElementById("thankyou");
+        const pics = document.querySelector("#cats img");
+        const button = document.getElementById("randomizer");
+
+        button.addEventListener("click", () => {
+            // Random font
+            const randomFont = fonts[Math.floor(Math.random() * fonts.length)];
+            message.className = '';
+            message.classList.add(randomFont);
+        });
     </script>
+
 </body>
 </html>
